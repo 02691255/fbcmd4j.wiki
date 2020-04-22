@@ -7,10 +7,12 @@ Clonar el repositorio
 Abrirlo en Eclipse
 En Facebook configurar la cuenta del cliente
 Desplegar el menu
-1.- Obtener el NewFeed
-2.- Obtener el Wall
-3.- Publica un Estado
-4.- Publica un Link
-5.- Salir
+"0.- Obtener el NewFeed"
+"1.- Obtener el Wall"
+"2.- Publica un Estado"
+"3.- Publica un Link"
+"4.- Salir"
+
+
 
 ***
